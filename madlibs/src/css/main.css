@@ -20,12 +20,13 @@ body {
   margin: 0;
   font-family: "Inter", sans-serif;
   color: var(--pine);
-  background: linear-gradient(180deg, rgba(183, 211, 193, 0.45), transparent 26%),
-    linear-gradient(180deg, #00dcff 0%, #ff6300 100%);
+  background-color: #005a69;
+  /* background: linear-gradient(180deg, rgba(183, 211, 193, 0.45), transparent 26%),
+    linear-gradient(180deg, #00dcff 0%, #ff6300 100%); */
   overflow-x: hidden;
 }
 
-body::before,
+/* body::before,
 body::after {
     content: "";
     position: fixed;
@@ -36,7 +37,7 @@ body::after {
     border-radius: 50% 50% 0 0;
     background: rgb(12 55 29 / 71%);
     box-shadow: 80px 30px 0 rgb(1 57 28 / 46%);
-}
+} */
 
 body::before {
   left: -100px;
@@ -341,6 +342,7 @@ h1 u {
   margin: 0 0 0.25rem;
   font-family: Georgia, serif;
   color: var(--pine);
+  text-align: center;
 }
 
 .random-story-button {

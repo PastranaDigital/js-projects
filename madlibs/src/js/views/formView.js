@@ -17,7 +17,7 @@ class FormView extends View {
 			.map(
 				(placeholder) => `
 					<label for="${placeholder}">${this.formatLabel(placeholder)}:</label>
-					<input type="text" id="${placeholder}" name="${placeholder}" required />
+					<input type="text" id="${placeholder}" name="${placeholder}" />
 				`
 			)
 			.join('') + '<button type="submit">Generate Story</button>';

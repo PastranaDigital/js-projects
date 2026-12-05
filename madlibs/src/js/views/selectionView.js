@@ -35,7 +35,7 @@ class SelectionView extends View {
 				</div>
 				<button class="random-story-button" type="button" data-random-story>
 					<span aria-hidden="true">🎲</span>
-					Random story
+					Random Story
 				</button>
 				<div class="story-list">
 					${visibleStories

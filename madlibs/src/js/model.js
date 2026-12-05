@@ -158,8 +158,13 @@ export const saveAnswers = function (answers) {
 export const generateStory = function () {
 	let story = state.currentMadLib.template;
 
-	for (const [placeholder, answer] of Object.entries(state.answers)) {
-		const safeAnswer = answer.trim() || `a ${placeholder.toLowerCase().replaceAll('_', ' ')}`;
+	for (const placeholder of state.currentMadLib.placeholders) {
+		const answer = state.answers[placeholder]?.trim() || '';
+		const readablePlaceholder = placeholder
+			.toLowerCase()
+			.replaceAll('_', ' ')
+			.replace(/\b\w/g, (letter) => letter.toUpperCase());
+		const safeAnswer = answer || `[${readablePlaceholder}]`;
 		story = story.replaceAll(`{${placeholder}}`, safeAnswer);
 	}
 
