@@ -20,7 +20,11 @@ const controlFormSubmit = function (answers) {
 	storyView.renderLoading();
 
 	window.setTimeout(() => {
-		storyView.render(model.generateStory());
+		storyView.render({
+			title: model.state.currentMadLib.title,
+			emoji: model.state.currentMadLib.emoji,
+			story: model.generateStory(),
+		});
 	}, 1000);
 };
 

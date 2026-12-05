@@ -6,7 +6,10 @@ class StoryView extends View {
 	_errorMessage = 'Could not generate the story.';
 
 	_generateMarkup() {
-		return this._data;
+		return `
+			<h2 class="generated-story-title">${this._data.emoji} ${this._data.title}</h2>
+			${this._data.story}
+		`;
 	}
 
 	renderLoading() {

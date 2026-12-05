@@ -155,18 +155,15 @@ h1 u {
   line-height: 1.7;
 }
 
-#madLibOutput:not(:empty)::before {
-  content: "🪵 Campfire Story";
-  display: block;
-  margin-bottom: 0.65rem;
-  padding-bottom: 0.55rem;
+.generated-story-title {
+  margin: 0 0 0.75rem;
+  padding-bottom: 0.65rem;
   border-bottom: 2px dashed #d8caa5;
   color: var(--orange);
   font-family: "Inter", sans-serif;
-  font-size: 0.78rem;
-  font-weight: 900;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: clamp(1.25rem, 6vw, 1.65rem);
+  line-height: 1.25;
+  text-align: center;
 }
 
 #madLibOutput p {
