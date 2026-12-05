@@ -173,6 +173,71 @@ h1 u {
   margin: 0.7rem 0;
 }
 
+#madLibOutput.progress-loading {
+  min-height: 140px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  text-align: center;
+}
+
+#madLibOutput.progress-loading::before {
+  content: "🪵 Campfire Loading";
+}
+
+.camp-progress {
+  width: 100%;
+  font-family: "Inter", sans-serif;
+}
+
+.camp-progress p {
+  margin: 0 0 0.75rem;
+  color: var(--pine);
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.camp-progress-track {
+  width: 100%;
+  height: 26px;
+  padding: 5px;
+  overflow: hidden;
+  border: 2px solid var(--pine);
+  border-radius: 999px;
+  background: repeating-linear-gradient(45deg, #eadcae 0 8px, #d7c493 8px 16px);
+}
+
+.camp-progress-fill {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--orange), var(--gold));
+  transform-origin: left;
+  animation: stoke-campfire 1s ease-in-out forwards;
+}
+
+.camp-progress-fill span {
+  position: absolute;
+  right: -10px;
+  top: 50%;
+  font-size: 1.15rem;
+  transform: translateY(-52%);
+  filter: drop-shadow(0 2px 2px rgba(24, 56, 45, 0.35));
+}
+
+@keyframes stoke-campfire {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .camp-progress-fill {
+    animation-duration: 0.01ms;
+  }
+}
+
 @media (min-width: 700px) {
   .wrapper {
     padding-top: 3.25rem;
