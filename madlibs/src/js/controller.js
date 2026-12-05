@@ -1,8 +1,18 @@
 console.clear();
 
 import * as model from './model.js';
+import selectionView from './views/selectionView.js';
 import formView from './views/formView.js';
 import storyView from './views/storyView.js';
+
+const controlStorySelect = function (madLibId) {
+	const selectedMadLib = model.selectMadLib(madLibId);
+	if (!selectedMadLib) return;
+
+	selectionView.hide();
+	formView.show();
+	formView.render(selectedMadLib);
+};
 
 const controlFormSubmit = function (answers) {
 	model.saveAnswers(answers);
@@ -15,8 +25,9 @@ const controlFormSubmit = function (answers) {
 };
 
 const init = function () {
-	model.selectRandomMadLib();
-	formView.render(model.state.currentMadLib);
+	formView.hide();
+	selectionView.render(model.madLibs);
+	selectionView.addHandlerStorySelect(controlStorySelect);
 	formView.addHandlerSubmit(controlFormSubmit);
 };
 

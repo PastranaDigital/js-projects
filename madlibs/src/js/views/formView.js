@@ -13,7 +13,7 @@ class FormView extends View {
 	}
 
 	_generateMarkup() {
-		return this._data.placeholders
+		return `<h2 class="form-story-title">${this._data.emoji} ${this._data.title}</h2>` + this._data.placeholders
 			.map(
 				(placeholder) => `
 					<label for="${placeholder}">${this.formatLabel(placeholder)}:</label>

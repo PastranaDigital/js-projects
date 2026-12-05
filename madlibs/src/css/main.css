@@ -252,4 +252,97 @@ h1 u {
   #madLibForm button {
     grid-column: 1 / -1;
   }
+
+  .story-list {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+#storySelection {
+  width: 100%;
+}
+
+.story-selection-card {
+  padding: 1.35rem;
+  border: 1px solid rgba(255, 248, 232, 0.7);
+  border-radius: 22px;
+  background: rgba(255, 248, 232, 0.94);
+  box-shadow: 0 18px 45px rgba(60, 55, 35, 0.18);
+}
+
+.story-selection-card h2 {
+  margin: 0.15rem 0 1rem;
+  color: var(--pine);
+  font-family: Georgia, serif;
+  font-size: clamp(1.65rem, 8vw, 2.35rem);
+}
+
+.story-selection-eyebrow {
+  margin: 0;
+  color: var(--orange);
+  font-size: 0.75rem;
+  font-weight: 900;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.story-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.story-choice {
+  width: 100%;
+  min-height: 74px;
+  display: grid;
+  grid-template-columns: 48px 1fr auto;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border: 2px solid #d8caa5;
+  border-radius: 15px;
+  background: #fffdf6;
+  color: var(--pine);
+  text-align: left;
+  cursor: pointer;
+  transition: transform 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.story-choice:hover,
+.story-choice:focus-visible {
+  border-color: var(--orange);
+  box-shadow: 0 6px 0 rgba(214, 107, 56, 0.16);
+  transform: translateY(-2px);
+  outline: none;
+}
+
+.story-choice-emoji {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #eedca8;
+  font-size: 1.5rem;
+}
+
+.story-choice-copy {
+  display: grid;
+  gap: 0.2rem;
+}
+
+.story-choice-copy strong {
+  font-size: 1rem;
+}
+
+.story-choice-copy small {
+  color: var(--pine-light);
+  line-height: 1.35;
+}
+
+.form-story-title {
+  grid-column: 1 / -1;
+  margin: 0 0 0.25rem;
+  font-family: Georgia, serif;
+  color: var(--pine);
 }
