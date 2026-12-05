@@ -9,7 +9,7 @@ class SelectionView extends View {
 		return `
 			<section class="story-selection-card">
 				<p class="story-selection-eyebrow">Choose your adventure</p>
-				<h2>Pick a MadLib</h2>
+				<h2>Pick One</h2>
 				<div class="story-list">
 					${this._data
 						.map(
