@@ -1,0 +1,20 @@
+{
+  "name": "madlibs",
+  "version": "1.0.0",
+  "description": "Mobile site for use at campfires and while waiting in line with others",
+  "license": "ISC",
+  "author": "Omar Pastrana",
+  "type": "commonjs",
+  "default": "controller.js",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html --dist-dir ./dist"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "core-js": "^3.51.0",
+    "regenerator-runtime": "^0.14.1"
+  }
+}
