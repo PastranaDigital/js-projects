@@ -15,3 +15,9 @@ https://sight-words-pastrana-digital.netlify.app/
 -   flash card style game for my son's sight words
 -   user selects length of the quiz
 -   user marks if pronunciation was correct or not
+
+## Campfire Mad Libs
+https://campfirestories-pastranadigital.netlify.app
+-   User selects from multiple stories
+-   Fills out the placeholders
+-   Story is revealed in completed form
