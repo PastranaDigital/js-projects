@@ -21,7 +21,7 @@ body {
   font-family: "Inter", sans-serif;
   color: var(--pine);
   background: linear-gradient(180deg, rgba(183, 211, 193, 0.45), transparent 26%),
-    linear-gradient(135deg, #00dcff 0%, #ff6300 100%);
+    linear-gradient(180deg, #00dcff 0%, #ff6300 100%);
   overflow-x: hidden;
 }
 
@@ -346,7 +346,7 @@ h1 u {
 .random-story-button {
   width: 100%;
   min-height: 52px;
-  margin-top: 0.75rem;
+  margin: 0.5rem 0 1rem;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -372,4 +372,51 @@ h1 u {
 .random-story-button:active {
   transform: translateY(3px);
   box-shadow: 0 2px 0 var(--pine);
+}
+
+.category-filters {
+  display: flex;
+  gap: 0.55rem;
+  /* margin: 0 0 1rem; */
+  padding-bottom: 0.25rem;
+  /* overflow-x: auto; */
+  scrollbar-width: thin;
+  flex-wrap: wrap;
+}
+
+.category-filter {
+  flex: 0 0 auto;
+  /* min-height: 38px; */
+  padding: 0.25rem 0.75rem;
+  border: 2px solid #d8caa5;
+  border-radius: 999px;
+  background: #fffdf6;
+  color: var(--pine);
+  font: 800 0.78rem "Inter", sans-serif;
+  cursor: pointer;
+}
+
+.category-filter.active {
+  border-color: var(--pine);
+  background: var(--pine);
+  color: var(--cream);
+  box-shadow: 0 3px 0 #0e251c;
+}
+
+.category-filter:focus-visible {
+  outline: 3px solid rgba(214, 107, 56, 0.35);
+  outline-offset: 2px;
+}
+
+.story-category-label {
+  width: fit-content;
+  margin-top: 0.15rem;
+  padding: 0.12rem 0.45rem;
+  border-radius: 999px;
+  background: #eadcae;
+  color: var(--pine-light);
+  font-size: 0.68rem;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }

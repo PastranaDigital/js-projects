@@ -40,6 +40,7 @@ const controlRandomStory = function () {
 const init = function () {
 	formView.hide();
 	selectionView.render(model.madLibs);
+	selectionView.addHandlerCategorySelect();
 	selectionView.addHandlerStorySelect(controlStorySelect);
 	selectionView.addHandlerRandomStory(controlRandomStory);
 	formView.addHandlerSubmit(controlFormSubmit);
