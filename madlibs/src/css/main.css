@@ -343,3 +343,34 @@ h1 u {
   font-family: Georgia, serif;
   color: var(--pine);
 }
+
+.random-story-button {
+  width: 100%;
+  min-height: 52px;
+  margin-top: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  border: 2px solid var(--pine);
+  border-radius: 14px;
+  background: var(--gold);
+  color: var(--pine);
+  font: 800 1rem "Inter", sans-serif;
+  cursor: pointer;
+  box-shadow: 0 5px 0 var(--pine);
+  transition: transform 150ms ease, box-shadow 150ms ease, background 150ms ease;
+}
+
+.random-story-button:hover,
+.random-story-button:focus-visible {
+  background: #f1cb78;
+  transform: translateY(-2px);
+  box-shadow: 0 7px 0 var(--pine);
+  outline: none;
+}
+
+.random-story-button:active {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 var(--pine);
+}

@@ -26,6 +26,10 @@ class SelectionView extends View {
 						)
 						.join('')}
 				</div>
+				<button class="random-story-button" type="button" data-random-story>
+					<span aria-hidden="true">🎲</span>
+					Random story
+				</button>
 			</section>
 		`;
 	}
@@ -36,6 +40,11 @@ class SelectionView extends View {
 			if (!button) return;
 			handler(button.dataset.storyId);
 		});
+	}
+
+	addHandlerRandomStory(handler) {
+		const button = this._parentElement.querySelector('[data-random-story]');
+		button.addEventListener('click', handler);
 	}
 
 	hide() {

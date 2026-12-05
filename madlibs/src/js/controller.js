@@ -28,10 +28,20 @@ const controlFormSubmit = function (answers) {
 	}, 1000);
 };
 
+const controlRandomStory = function () {
+	const selectedMadLib = model.selectRandomMadLib();
+	if (!selectedMadLib) return;
+
+	selectionView.hide();
+	formView.show();
+	formView.render(selectedMadLib);
+};
+
 const init = function () {
 	formView.hide();
 	selectionView.render(model.madLibs);
 	selectionView.addHandlerStorySelect(controlStorySelect);
+	selectionView.addHandlerRandomStory(controlRandomStory);
 	formView.addHandlerSubmit(controlFormSubmit);
 };
 
