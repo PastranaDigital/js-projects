@@ -30,6 +30,14 @@ class FormView extends View {
 			handler(Object.fromEntries(formData));
 		});
 	}
+
+	hide() {
+		this._parentElement.hidden = true;
+	}
+
+	show() {
+		this._parentElement.hidden = false;
+	}
 }
 
 export default new FormView();

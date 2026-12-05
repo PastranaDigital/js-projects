@@ -6,6 +6,7 @@ import storyView from './views/storyView.js';
 
 const controlFormSubmit = function (answers) {
 	model.saveAnswers(answers);
+	formView.hide();
 	storyView.render(model.generateStory());
 };
 
